@@ -1,0 +1,76 @@
+==================================================================
+P13 — P13 Detalle completo de un viaje
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #1 — COMPLETADO — Cobro: PAGADO
+────────────────────────────────────────────────────────────────────────
+Cliente:            Ana López Hernández (ID 1)
+Teléfono contacto:  5551000001
+Origen:             Av. Reforma 100
+Destino:            Aeropuerto Internacional Benito Juárez
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 11:31
+Hora solicitada:    2026-11-23 11:31
+Fin estimado:       2026-11-23 12:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Luis Alberto Torres (ID 1) — licencia LIC-0001
+Vehículo:           Nissan Versa 2020 — placa ABC1234 (ID 1, capacidad 4)
+Tarifa acordada:    $150.00 (referencia: Viaje medio)
+Inicio / fin:       2026-11-23 11:41 / 2026-11-23 12:31
+Pago:               #1 $150.00 — EFECTIVO — 2026-11-23 16:31
+Total cobrado:      $150.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

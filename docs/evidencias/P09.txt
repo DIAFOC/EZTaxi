@@ -1,0 +1,151 @@
+==================================================================
+P09 — P09 Asignación de conductor y vehículo disponibles
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+Conductores disponibles en este momento:
+ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  0       -                 -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000001  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+2   Rosa Elena Vargas     5552000002  LIC-0002    DISPONIBLE  2       -                 -
+Vehículos disponibles en este momento:
+ID  PLACA    MARCA / MODELO       CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa 2020    4     DISPONIBLE  2       -                 -
+3   JKL9012  Toyota Corolla 2021  4     DISPONIBLE  1       2026-11-24 16:31  -
+7   PLM4567  Nissan March 2024    2     DISPONIBLE  0       -                 -
+8   TST9012  Nissan Prueba P05    4     DISPONIBLE  0       -                 -
+6   UIO2345  Kia Rio 2022         4     DISPONIBLE  0       -                 -
+2   XYZ5678  Chevrolet Aveo 2019  4     DISPONIBLE  2       -                 -
+El sistema rechazará traslapes de 60 min, recursos no disponibles o capacidad insuficiente.
+ID del viaje a asignar: ID del conductor: ID del vehículo: ¿Confirmar asignación? [S/n]: Viaje asignado. La disponibilidad operativa se ocupa al iniciar el viaje.
+Viaje #11 — ASIGNADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            OCASIONAL (sin cuenta permanente)
+Teléfono contacto:  5559007007
+Origen:             Origen P07 inmediato
+Destino:            Destino P07 inmediato
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2026-11-23 16:31
+Fin estimado:       2026-11-23 17:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Conductor Prueba P05 (ID 7) — licencia LIC-P05-01
+Vehículo:           Nissan Prueba P05 — placa TST9012 (ID 8, capacidad 4)
+Tarifa acordada:    $80.00 (referencia: Viaje corto)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Disponibilidad registrada en la vista ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: Buscar por nombre, teléfono o licencia (Enter = todos): ¿Incluir conductores retirados? [s/N]: ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  1       2026-11-23 16:31  -
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

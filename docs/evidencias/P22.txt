@@ -1,0 +1,109 @@
+==================================================================
+P22 — P22 Búsqueda con comillas y captura con caracteres inesperados
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Búsqueda con intento de inyección ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: Buscar por nombre o teléfono (Enter = todos): ¿Incluir clientes retirados? [s/N]: No hay clientes que coincidan.
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Alta de cliente con apóstrofo y comillas ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: Registrar cliente nuevo. Enter vacío cancela.
+Nombre completo: Teléfono (se conservarán solo dígitos): Dirección (opcional): ¿Registrar a O'Reilly "P22" con teléfono 5559002200? [S/n]: Cliente registrado con ID 8.
+ID  NOMBRE          TELÉFONO    DIRECCIÓN            ESTADO  VIAJES  ÚLTIMO VIAJE  MOTIVO BAJA
+8   O'Reilly "P22"  5559002200  Calle "Comillas" 22  Activo  0       -             -
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

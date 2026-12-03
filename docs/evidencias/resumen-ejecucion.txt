@@ -1,0 +1,8 @@
+==================================================================
+Resumen de ejecución de la matriz P01–P23
+Fecha: 2026-11-23 16:31:13 GMT
+Comprobaciones: 93
+Fallos: 0
+==================================================================
+Evidencias: archivos P01.txt a P23.txt en este mismo directorio.
+No se incluyen contraseñas; todos los datos son ficticios.

@@ -1,0 +1,37 @@
+# Contexto de desarrollo (no forma parte de la aplicación publicada)
+/Prompt.md
+/Requerimientos_SitioTaxis.md
+/Visual Reference/
+
+# Binarios y artefactos de compilación
+/bin/
+/dist/
+/build/
+*.AppImage
+*.appimage
+
+# Credenciales y configuraciones locales (NUNCA versionar)
+.env
+*.env
+!.env.example
+/local/
+/dev/
+/secretos/
+*.pass
+*.password
+/config.env
+/consulta.env
+
+# Evidencias temporales pesadas
+/tmp/
+*.log
+
+# Go
+*.test
+coverage.out
+.gopath/
+.gocache/
+
+# Editores / SO
+.DS_Store
+*.swp

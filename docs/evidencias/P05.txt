@@ -1,0 +1,92 @@
+==================================================================
+P05 — P05 Alta de conductor y vehículo válidos
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: Registrar conductor nuevo. Enter vacío cancela.
+Nombre completo: Teléfono: Número de licencia (dato sensible de operación): ¿Registrar a Conductor Prueba P05 con licencia LIC-P05-01? [S/n]: Conductor registrado con ID 7. Disponible por defecto.
+ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  0       -                 -
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Registrar vehículo nuevo. Enter vacío cancela.
+Placa (estándar CDMX; se normaliza): Marca: Modelo: Capacidad de pasajeros (1-8) [4]: ¿Registrar vehículo placa TST9012 (Nissan Prueba P05), capacidad 4? [S/n]: Vehículo registrado con ID 8.
+ID  PLACA    MARCA / MODELO     CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+8   TST9012  Nissan Prueba P05  4     DISPONIBLE  0       -                 -
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

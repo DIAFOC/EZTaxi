@@ -1,0 +1,229 @@
+==================================================================
+P18 — P18 Viajes pendientes, en curso, pendientes de cobro e ingresos
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Pendientes de asignación ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: Viajes pendientes de asignación (vw_viajes_pendientes_asignacion):
+ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+14  2099-01-02 10:30  OCASIONAL 5559001102  Origen P11 B → Destino P11 B                 SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+
+--- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- En curso ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: Viajes en curso (vw_viajes_en_curso):
+ID  SOLICITADA        CLIENTE              ORIGEN → DESTINO                        CONDUCTOR            PLACA    ESTADO    TARIFA   COBRO
+5   2026-11-23 16:21  Ana López Hernández  Av. Reforma 100 → Zócalo de la Ciudad…  Patricia Núñez León  QWE3456  EN_CURSO  $200.00  NO APLICA
+
+--- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Pendientes de cobro ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: Viajes completados pendientes de cobro (vw_viajes_pendientes_cobro):
+ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO      TARIFA   COBRO
+10  2026-11-22 14:31  Jorge Mendoza Díaz    Calle Morelos 12 → Aeropuerto Internac…      Rosa Elena Vargas     XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  COMPLETADO  $80.00   PENDIENTE DE COBRO
+
+--- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Ingresos por intervalo ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: Fecha desde (AAAA-MM-DD): Fecha hasta (AAAA-MM-DD): Ingresos del 1900-01-01 al 2100-12-31 según fn_ingresos_periodo: $730.00
+Desglose diario (vw_ingresos_por_dia):
+FECHA       PAGOS  TOTAL    EFECTIVO  TARJETA  TRANSFERENCIA
+2026-10-24  1      $150.00  $0.00     $0.00    $150.00
+2026-11-22  1      $250.00  $0.00     $250.00  $0.00
+2026-11-23  2      $330.00  $330.00   $0.00    $0.00
+
+--- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

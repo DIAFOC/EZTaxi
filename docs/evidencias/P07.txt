@@ -1,0 +1,144 @@
+==================================================================
+P07 — P07 Solicitud inmediata ocasional y solicitud programada
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: Nueva solicitud de viaje. Enter vacío cancela.
+ID  NOMBRE                  TELÉFONO    DIRECCIÓN                     ESTADO  VIAJES  ÚLTIMO VIAJE      MOTIVO BAJA
+1   Ana López Hernández     5551000001  Av. Reforma 100, Cuauhtémoc   Activo  2       2026-11-23 16:21  -
+2   Carlos Ramírez Soto     5551000002  Calle Juárez 45, Centro       Activo  2       2026-11-25 16:31  -
+6   Cliente Ocasional Demo  5551000099  -                             Activo  0       -                 -
+7   Cliente Prueba P03      5559001003  Calle Prueba 3                Activo  0       -                 -
+4   Jorge Mendoza Díaz      5551000004  Calle Morelos 12, Coyoacán    Activo  2       2026-11-24 16:31  -
+3   María Fernanda Ruiz     5551000003  Insurgentes Sur 900, Benito…  Activo  2       2026-11-23 14:31  -
+ID de cliente (0 = cliente ocasional): Teléfono de contacto (obligatorio para ocasional): Lugar de origen: Destino: Número de pasajeros (1-8) [1]: Modalidad:
+  1) INMEDIATO
+  2) PROGRAMADO
+Opción: ID  NOMBRE             MONTO    ESTADO
+4   Servicio nocturno  $200.00  Activa
+1   Viaje corto        $80.00   Activa
+3   Viaje largo        $250.00  Activa
+2   Viaje medio        $170.00  Activa
+Tarifa de referencia (ID, 0 = solo importe manual): Importe acordado en MXN [80.00]: Resumen: Origen P07 inmediato → Destino P07 inmediato, INMEDIATO, 2 pasajero(s), contacto 5559007007, tarifa $80.00
+Cliente ocasional sin cuenta permanente. Ventana de traslape: 60 minutos.
+¿Registrar la solicitud? [S/n]: Solicitud registrada con ID 11 en estado SOLICITADO.
+Viaje #11 — SOLICITADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            OCASIONAL (sin cuenta permanente)
+Teléfono contacto:  5559007007
+Origen:             Origen P07 inmediato
+Destino:            Destino P07 inmediato
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2026-11-23 16:31
+Fin estimado:       2026-11-23 17:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          SIN ASIGNAR
+Vehículo:           SIN ASIGNAR
+Tarifa acordada:    $80.00 (referencia: Viaje corto)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: Nueva solicitud de viaje. Enter vacío cancela.
+ID  NOMBRE                  TELÉFONO    DIRECCIÓN                     ESTADO  VIAJES  ÚLTIMO VIAJE      MOTIVO BAJA
+1   Ana López Hernández     5551000001  Av. Reforma 100, Cuauhtémoc   Activo  2       2026-11-23 16:21  -
+2   Carlos Ramírez Soto     5551000002  Calle Juárez 45, Centro       Activo  2       2026-11-25 16:31  -
+6   Cliente Ocasional Demo  5551000099  -                             Activo  0       -                 -
+7   Cliente Prueba P03      5559001003  Calle Prueba 3                Activo  0       -                 -
+4   Jorge Mendoza Díaz      5551000004  Calle Morelos 12, Coyoacán    Activo  2       2026-11-24 16:31  -
+3   María Fernanda Ruiz     5551000003  Insurgentes Sur 900, Benito…  Activo  2       2026-11-23 14:31  -
+ID de cliente (0 = cliente ocasional): Cliente: Jorge Mendoza Díaz — 5551000004 — último viaje 2026-11-24 16:31
+Teléfono de contacto [5551000004]: Lugar de origen: Destino: Número de pasajeros (1-8) [1]: Modalidad:
+  1) INMEDIATO
+  2) PROGRAMADO
+Opción: Fecha y hora solicitada (AAAA-MM-DD HH:MM): ID  NOMBRE             MONTO    ESTADO
+4   Servicio nocturno  $200.00  Activa
+1   Viaje corto        $80.00   Activa
+3   Viaje largo        $250.00  Activa
+2   Viaje medio        $170.00  Activa
+Tarifa de referencia (ID, 0 = solo importe manual): Importe acordado en MXN [250.00]: Resumen: Origen P07 programado → Destino P07 programado, PROGRAMADO, 3 pasajero(s), contacto 5551000004, tarifa $250.00
+Cliente registrado ID 4. Ventana de traslape: 60 minutos.
+¿Registrar la solicitud? [S/n]: Solicitud registrada con ID 12 en estado SOLICITADO.
+Viaje #12 — SOLICITADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Origen P07 programado
+Destino:            Destino P07 programado
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2099-01-01 10:00
+Fin estimado:       2099-01-01 11:00 (ventana 60 min)
+Pasajeros:          3
+Conductor:          SIN ASIGNAR
+Vehículo:           SIN ASIGNAR
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

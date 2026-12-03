@@ -1,0 +1,386 @@
+==================================================================
+P12 — P12 Flujo de estados y transiciones inválidas
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Intento de completar un viaje ASIGNADO sin iniciar ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE              ORIGEN → DESTINO                        CONDUCTOR            PLACA    ESTADO    TARIFA   COBRO
+5   2026-11-23 16:21  Ana López Hernández  Av. Reforma 100 → Zócalo de la Ciudad…  Patricia Núñez León  QWE3456  EN_CURSO  $200.00  NO APLICA
+ID del viaje a completar: ¿Marcar el viaje como COMPLETADO? El cobro queda pendiente si no hay pago. [S/n]: Error: Solo un viaje EN_CURSO puede completarse.
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- Inicio válido: ASIGNADO → EN_CURSO ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO    TARIFA   COBRO
+13  2099-01-02 10:00  OCASIONAL 5559001101  Origen P11 A → Destino P11 A                 Conductor Prueba P05  TST9012  ASIGNADO  $80.00   NO APLICA
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  ASIGNADO  $80.00   NO APLICA
+4   2026-11-24 16:31  Jorge Mendoza Díaz    Calle Morelos 12 → Terminal de Autobus…      Miguel Ángel Santos   JKL9012  ASIGNADO  $150.00  NO APLICA
+ID del viaje a iniciar: ¿Pasar el viaje a EN CURSO? [S/n]: Viaje EN CURSO. Conductor y vehículo marcados como no disponibles por trigger.
+Viaje #11 — EN_CURSO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            OCASIONAL (sin cuenta permanente)
+Teléfono contacto:  5559007007
+Origen:             Origen P07 inmediato
+Destino:            Destino P07 inmediato
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2026-11-23 16:31
+Fin estimado:       2026-11-23 17:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Conductor Prueba P05 (ID 7) — licencia LIC-P05-01
+Vehículo:           Nissan Prueba P05 — placa TST9012 (ID 8, capacidad 4)
+Tarifa acordada:    $80.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 16:31 / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- Trigger de disponibilidad: conductor en viaje ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: Buscar por nombre, teléfono o licencia (Enter = todos): ¿Incluir conductores retirados? [s/N]: ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO    VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  EN VIAJE  2       2099-01-02 10:00  -
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Trigger de disponibilidad: vehículo en viaje ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Buscar por placa, marca o modelo (Enter = todos): ¿Incluir vehículos retirados? [s/N]: ID  PLACA    MARCA / MODELO     CAP.  ESTADO    VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+8   TST9012  Nissan Prueba P05  4     EN VIAJE  2       2099-01-02 10:00  -
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Completar: EN_CURSO → COMPLETADO ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO    TARIFA   COBRO
+5   2026-11-23 16:21  Ana López Hernández   Av. Reforma 100 → Zócalo de la Ciudad…       Patricia Núñez León   QWE3456  EN_CURSO  $200.00  NO APLICA
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  EN_CURSO  $80.00   NO APLICA
+ID del viaje a completar: ¿Marcar el viaje como COMPLETADO? El cobro queda pendiente si no hay pago. [S/n]: Viaje COMPLETADO. Puede registrar el pago en el menú Pagos.
+Viaje #11 — COMPLETADO — Cobro: PENDIENTE DE COBRO
+────────────────────────────────────────────────────────────────────────
+Cliente:            OCASIONAL (sin cuenta permanente)
+Teléfono contacto:  5559007007
+Origen:             Origen P07 inmediato
+Destino:            Destino P07 inmediato
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2026-11-23 16:31
+Fin estimado:       2026-11-23 17:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Conductor Prueba P05 (ID 7) — licencia LIC-P05-01
+Vehículo:           Nissan Prueba P05 — placa TST9012 (ID 8, capacidad 4)
+Tarifa acordada:    $80.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 16:31 / 2026-11-23 16:31
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- Intento de iniciar un viaje cancelado ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                         CONDUCTOR             PLACA    ESTADO    TARIFA   COBRO
+13  2099-01-02 10:00  OCASIONAL 5559001101  Origen P11 A → Destino P11 A             Conductor Prueba P05  TST9012  ASIGNADO  $80.00   NO APLICA
+4   2026-11-24 16:31  Jorge Mendoza Díaz    Calle Morelos 12 → Terminal de Autobus…  Miguel Ángel Santos   JKL9012  ASIGNADO  $150.00  NO APLICA
+ID del viaje a iniciar: ¿Pasar el viaje a EN CURSO? [S/n]: Error: Solo un viaje ASIGNADO puede pasar a EN_CURSO.
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.

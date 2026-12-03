@@ -1,0 +1,9 @@
+==================================================================
+Resumen de portabilidad (distrobox)
+Fecha: 2026-11-23 16:17:39 GMT
+Comprobaciones: 20
+Fallos: 0
+==================================================================
+El binario se compiló con CGO_ENABLED=0 y no depende de bibliotecas
+del sistema operativo. La base MariaDB se ejecuta fuera del contenedor
+de prueba y se accede por red local.

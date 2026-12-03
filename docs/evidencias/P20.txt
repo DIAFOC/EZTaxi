@@ -1,0 +1,351 @@
+==================================================================
+P20 — P20 Retiro de conductor/vehículo con historial
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Retirar conductor 2 y vehículo 2 (con viajes históricos) ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: ID de conductor a retirar: Motivo del retiro: Conductor: Rosa Elena Vargas — licencia LIC-0002
+¿Retirar de servicio sin borrar su historial? [s/N]: Conductor 2 retirado; historial conservado.
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: ID de vehículo a retirar: Motivo del retiro: Vehículo: Chevrolet Aveo 2019 — placa XYZ5678
+¿Retirar de servicio sin borrar su historial? [s/N]: Vehículo 2 retirado; historial conservado y placa activa liberada.
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Historial del conductor retirado ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: ID de conductor: Historial de Rosa Elena Vargas (licencia LIC-0002), 2 viajes.
+ID  SOLICITADA        CLIENTE              ORIGEN → DESTINO                         CONDUCTOR          PLACA    ESTADO      TARIFA   COBRO
+2   2026-11-22 16:31  Carlos Ramírez Soto  Calle Juárez 45 → Estadio Azteca         Rosa Elena Vargas  XYZ5678  COMPLETADO  $250.00  PAGADO
+10  2026-11-22 14:31  Jorge Mendoza Díaz   Calle Morelos 12 → Aeropuerto Internac…  Rosa Elena Vargas  XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+¿Calcular viajes e ingresos de un periodo con funciones almacenadas? [s/N]: 
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Historial del vehículo retirado ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: ID de vehículo: Historial de Chevrolet Aveo 2019, placa XYZ5678: 2 viajes.
+ID  SOLICITADA        CLIENTE              ORIGEN → DESTINO                         CONDUCTOR          PLACA    ESTADO      TARIFA   COBRO
+2   2026-11-22 16:31  Carlos Ramírez Soto  Calle Juárez 45 → Estadio Azteca         Rosa Elena Vargas  XYZ5678  COMPLETADO  $250.00  PAGADO
+10  2026-11-22 14:31  Jorge Mendoza Díaz   Calle Morelos 12 → Aeropuerto Internac…  Rosa Elena Vargas  XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Intento de asignar nuevo viaje al conductor retirado ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+14  2099-01-02 10:30  OCASIONAL 5559001102  Origen P11 B → Destino P11 B                 SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+Conductores disponibles en este momento:
+ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000001  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+Vehículos disponibles en este momento:
+ID  PLACA    MARCA / MODELO       CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa 2020    4     DISPONIBLE  2       -                 -
+3   JKL9012  Toyota Corolla 2021  4     DISPONIBLE  1       2026-11-24 16:31  -
+7   PLM4567  Nissan March 2024    2     DISPONIBLE  0       -                 -
+8   TST9012  Nissan Prueba P05    4     DISPONIBLE  2       2099-01-02 10:00  -
+6   UIO2345  Kia Rio 2022         4     DISPONIBLE  0       -                 -
+El sistema rechazará traslapes de 60 min, recursos no disponibles o capacidad insuficiente.
+ID del viaje a asignar: ID del conductor: ID del vehículo: ¿Confirmar asignación? [S/n]: Error: El conductor está retirado y no puede asignarse.
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- Intento de asignar nuevo viaje al vehículo retirado ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+14  2099-01-02 10:30  OCASIONAL 5559001102  Origen P11 B → Destino P11 B                 SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+Conductores disponibles en este momento:
+ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000001  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+Vehículos disponibles en este momento:
+ID  PLACA    MARCA / MODELO       CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa 2020    4     DISPONIBLE  2       -                 -
+3   JKL9012  Toyota Corolla 2021  4     DISPONIBLE  1       2026-11-24 16:31  -
+7   PLM4567  Nissan March 2024    2     DISPONIBLE  0       -                 -
+8   TST9012  Nissan Prueba P05    4     DISPONIBLE  2       2099-01-02 10:00  -
+6   UIO2345  Kia Rio 2022         4     DISPONIBLE  0       -                 -
+El sistema rechazará traslapes de 60 min, recursos no disponibles o capacidad insuficiente.
+ID del viaje a asignar: ID del conductor: ID del vehículo: ¿Confirmar asignación? [S/n]: Error: El vehículo está retirado y no puede asignarse.
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

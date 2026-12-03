@@ -1,0 +1,4 @@
+#!/bin/sh
+# AppRun para la AppImage del cliente de consola.
+HERE="$(dirname "$(readlink -f "$0")")"
+exec "$HERE/usr/bin/taxi-central" "$@"

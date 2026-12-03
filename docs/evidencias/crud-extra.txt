@@ -1,0 +1,551 @@
+==================================================================
+CRUD adicional: actualizaciones, retiro/reactivación y tarifa
+Fecha: 2026-11-23 16:31:13 GMT
+Datos ficticios; sin contraseñas.
+==================================================================
+
+--- Actualizar cliente 1 (dirección) y consultarlo ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: ID  NOMBRE                  TELÉFONO    DIRECCIÓN                     ESTADO  VIAJES  ÚLTIMO VIAJE      MOTIVO BAJA
+1   Ana López Hernández     5551000001  Av. Reforma 100, Cuauhtémoc   Activo  2       2026-11-23 16:21  -
+2   Carlos Ramírez Soto     5551000002  Calle Juárez 45, Centro       Activo  2       2026-11-25 16:31  -
+6   Cliente Ocasional Demo  5551000099  -                             Activo  0       -                 -
+7   Cliente Prueba P03      5559001003  Calle Prueba 3                Activo  0       -                 -
+4   Jorge Mendoza Díaz      5551000004  Calle Morelos 12, Coyoacán    Activo  3       2099-01-01 10:00  -
+3   María Fernanda Ruiz     5551000003  Insurgentes Sur 900, Benito…  Activo  2       2026-11-23 14:31  -
+8   O'Reilly "P22"          5559002200  Calle "Comillas" 22           Activo  0       -                 -
+ID de cliente a modificar: Nombre completo [Ana López Hernández]: Teléfono [5551000001]: Dirección [Av. Reforma 100, Cuauhtémoc] (escriba - para borrar): ¿Guardar cambios del cliente? [S/n]: Cliente actualizado.
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: Buscar por nombre o teléfono (Enter = todos): ¿Incluir clientes retirados? [s/N]: ID  NOMBRE               TELÉFONO    DIRECCIÓN            ESTADO  VIAJES  ÚLTIMO VIAJE      MOTIVO BAJA
+1   Ana López Hernández  5551000001  Calle Actualizada 1  Activo  2       2026-11-23 16:21  -
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Retirar y reactivar cliente 3 (con historial) ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: ID de cliente a retirar: Motivo del retiro (se conservará el historial): Cliente: María Fernanda Ruiz — 5551000003
+¿Retirar de uso a este cliente sin borrar su historial? [s/N]: Cliente 3 retirado; historial conservado.
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Reactivar cliente 3 ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: ID de cliente a reactivar: ¿Reactivar este cliente? [S/n]: Cliente 3 reactivado.
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Actualizar conductor 1 y cambiar disponibilidad ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000001  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+4   Patricia Núñez León   5552000004  LIC-0004    EN VIAJE    1       -                 -
+ID de conductor a modificar: Nombre completo [Luis Alberto Torres]: Teléfono [5552000001]: Licencia [LIC-0001]: ¿Guardar cambios del conductor? [S/n]: Conductor actualizado.
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000099  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+4   Patricia Núñez León   5552000004  LIC-0004    EN VIAJE    1       -                 -
+ID de conductor: Luis Alberto Torres — disponibilidad actual: Sí (DISPONIBLE)
+  1) Marcar disponible
+  2) Marcar no disponible
+Opción: Disponibilidad actualizada. Nota: iniciar un viaje la desactiva automáticamente y completarlo/cancelarlo la restablece.
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO         VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE     2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE     0       -                 -
+1   Luis Alberto Torres   5552000099  LIC-0001    NO DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE     1       2026-11-24 16:31  -
+4   Patricia Núñez León   5552000004  LIC-0004    EN VIAJE       1       -                 -
+ID de conductor: Luis Alberto Torres — disponibilidad actual: No (NO DISPONIBLE)
+  1) Marcar disponible
+  2) Marcar no disponible
+Opción: Disponibilidad actualizada. Nota: iniciar un viaje la desactiva automáticamente y completarlo/cancelarlo la restablece.
+
+--- CONDUCTORES ---
+  1) Listar / buscar conductores
+  2) Registrar conductor
+  3) Modificar conductor
+  4) Cambiar disponibilidad
+  5) Retirar conductor
+  6) Reactivar conductor
+  7) Historial de viajes de un conductor
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Actualizar vehículo 1 y consultarlo ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: ID  PLACA    MARCA / MODELO       CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa 2020    4     DISPONIBLE  2       -                 -
+3   JKL9012  Toyota Corolla 2021  4     DISPONIBLE  1       2026-11-24 16:31  -
+7   PLM4567  Nissan March 2024    2     DISPONIBLE  0       -                 -
+4   QWE3456  Nissan Tsuru 2018    4     EN VIAJE    1       -                 -
+8   TST9012  Nissan Prueba P05    4     DISPONIBLE  2       2099-01-02 10:00  -
+6   UIO2345  Kia Rio 2022         4     DISPONIBLE  0       -                 -
+ID de vehículo a modificar: Placa [ABC1234]: Marca [Nissan]: Modelo [Versa 2020]: Capacidad de pasajeros (1-8) [4]: ¿Guardar cambios del vehículo? [S/n]: Vehículo actualizado.
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Buscar por placa, marca o modelo (Enter = todos): ¿Incluir vehículos retirados? [s/N]: ID  PLACA    MARCA / MODELO            CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa Actualizado  4     DISPONIBLE  2       -                 -
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Cambiar tarifa de referencia 3 a 260 y verificar viaje histórico 2 ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- TARIFAS DE REFERENCIA ---
+  1) Listar tarifas
+  2) Registrar tarifa
+  3) Actualizar tarifa
+  0) Volver
+Opción: ID  NOMBRE             MONTO    ESTADO
+4   Servicio nocturno  $200.00  Activa
+1   Viaje corto        $80.00   Activa
+3   Viaje largo        $250.00  Activa
+2   Viaje medio        $170.00  Activa
+ID de tarifa a actualizar: Nombre [Viaje largo]: Monto de referencia en MXN [250.00]: ¿Tarifa activa? [S/n]: ¿Guardar cambios de la tarifa? [S/n]: Tarifa actualizada. Los viajes históricos mantienen la tarifa acordada original.
+
+--- TARIFAS DE REFERENCIA ---
+  1) Listar tarifas
+  2) Registrar tarifa
+  3) Actualizar tarifa
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #2 — COMPLETADO — Cobro: PAGADO
+────────────────────────────────────────────────────────────────────────
+Cliente:            Carlos Ramírez Soto (ID 2)
+Teléfono contacto:  5551000002
+Origen:             Calle Juárez 45
+Destino:            Estadio Azteca
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-22 16:31
+Hora solicitada:    2026-11-22 16:31
+Fin estimado:       2026-11-22 17:31 (ventana 60 min)
+Pasajeros:          3
+Conductor:          Rosa Elena Vargas (ID 2) — licencia LIC-0002
+Vehículo:           Chevrolet Aveo 2019 — placa XYZ5678 (ID 2, capacidad 4)
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       2026-11-22 16:41 / 2026-11-22 17:31
+Pago:               #2 $250.00 — TARJETA — 2026-11-22 17:41
+Total cobrado:      $250.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Editar solicitud 7 (aún no asignada) ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+14  2099-01-02 10:30  OCASIONAL 5559001102  Origen P11 B → Destino P11 B                 SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+ID de la solicitud a editar: Teléfono de contacto [5551000002]: Origen [Calle Juárez 45]: Destino [Ciudad Universitaria]: Pasajeros (1-8) [2]: Modalidad actual: PROGRAMADO
+  1) INMEDIATO
+  2) PROGRAMADO
+Opción (Enter conserva, 1 o 2): ID  NOMBRE             MONTO    ESTADO
+4   Servicio nocturno  $200.00  Activa
+1   Viaje corto        $80.00   Activa
+3   Viaje largo        $260.00  Activa
+2   Viaje medio        $170.00  Activa
+Tarifa de referencia (ID, 0 = sin referencia) [3]: Importe acordado en MXN [250.00]: ¿Guardar cambios de la solicitud? [S/n]: Solicitud actualizada.
+Viaje #7 — SOLICITADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            Carlos Ramírez Soto (ID 2)
+Teléfono contacto:  5551000002
+Origen:             Origen CRUD extra
+Destino:            Ciudad Universitaria
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 17:31
+Hora solicitada:    2026-11-25 16:31
+Fin estimado:       2026-11-25 17:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          SIN ASIGNAR
+Vehículo:           SIN ASIGNAR
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+Comprobaciones: 12
+Fallos: 0

@@ -1,0 +1,104 @@
+==================================================================
+P23 — P23 Persistencia después de salir y reiniciar
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Nueva ejecución: consultar viaje pagado y pagos ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #3 — COMPLETADO — Cobro: PAGADO
+────────────────────────────────────────────────────────────────────────
+Cliente:            María Fernanda Ruiz (ID 3)
+Teléfono contacto:  5551000003
+Origen:             Insurgentes Sur 900
+Destino:            Calle Madero 30
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 14:31
+Hora solicitada:    2026-11-23 14:31
+Fin estimado:       2026-11-23 15:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Luis Alberto Torres (ID 1) — licencia LIC-0001
+Vehículo:           Nissan Versa 2020 — placa ABC1234 (ID 1, capacidad 4)
+Tarifa acordada:    $180.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 14:41 / 2026-11-23 15:01
+Pago:               #4 $180.00 — EFECTIVO — 2026-11-23 16:31
+Total cobrado:      $180.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: Fecha desde (AAAA-MM-DD, Enter = sin límite): Fecha hasta (AAAA-MM-DD, Enter = sin límite): PAGO  VIAJE  FECHA             IMPORTE  MÉTODO         CLIENTE              CONDUCTOR            PLACA    DESTINO
+4     3      2026-11-23 16:31  $180.00  EFECTIVO       María Fernanda Ruiz  Luis Alberto Torres  ABC1234  Calle Madero 30
+1     1      2026-11-23 16:31  $150.00  EFECTIVO       Ana López Hernández  Luis Alberto Torres  ABC1234  Aeropuerto Internaciona…
+2     2      2026-11-22 17:41  $250.00  TARJETA        Carlos Ramírez Soto  Rosa Elena Vargas    XYZ5678  Estadio Azteca
+3     9      2026-10-24 17:31  $150.00  TRANSFERENCIA  Laura Gómez Peña     Andrés Castro Rivas  RTY7890  Santa Fe Centro
+
+--- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

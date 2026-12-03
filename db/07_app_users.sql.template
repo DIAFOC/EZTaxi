@@ -1,0 +1,90 @@
+-- =====================================================================
+-- Sitio de Taxis Central — Cuentas de aplicación con privilegios mínimos
+-- PLANTILLA: taxi-setup sustituye los marcadores y ejecuta este archivo.
+-- No coloque contraseñas reales en este archivo ni en el repositorio.
+--
+-- RBAC de base de datos:
+--   * taxi_operador: consulta vistas y ejecuta procedimientos/funciones
+--     de operación. NO tiene SELECT/INSERT/UPDATE/DELETE sobre tablas.
+--   * taxi_consulta: solo consulta vistas y ejecuta funciones de informe.
+--   * Ninguna cuenta tiene privilegios administrativos ni acceso a otras
+--     bases. La aplicación nunca se conecta como root.
+-- =====================================================================
+USE taxi_central;
+SET NAMES utf8mb4;
+
+CREATE USER IF NOT EXISTS 'taxi_operador'@'__APP_HOST__' IDENTIFIED BY '__APP_PASSWORD__';
+ALTER USER 'taxi_operador'@'__APP_HOST__' IDENTIFIED BY '__APP_PASSWORD__';
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'taxi_operador'@'__APP_HOST__';
+
+CREATE USER IF NOT EXISTS 'taxi_consulta'@'__APP_HOST__' IDENTIFIED BY '__READ_PASSWORD__';
+ALTER USER 'taxi_consulta'@'__APP_HOST__' IDENTIFIED BY '__READ_PASSWORD__';
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'taxi_consulta'@'__READ_HOST__';
+
+-- ---------------------------------------------------------------------
+-- Operador: lectura de vistas y ejecución de la API del negocio.
+-- ---------------------------------------------------------------------
+GRANT SELECT ON taxi_central.vw_clientes                   TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_conductores                TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_disponibilidad_conductores TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_vehiculos                  TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_disponibilidad_vehiculos   TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_tarifas                    TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_detalle             TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_pendientes_asignacion TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_en_curso            TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_pendientes_cobro    TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_conductores         TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_pagos_detalle              TO 'taxi_operador'@'__APP_HOST__';
+GRANT SELECT ON taxi_central.vw_ingresos_por_dia           TO 'taxi_operador'@'__APP_HOST__';
+
+GRANT EXECUTE ON FUNCTION taxi_central.fn_total_cobrado_viaje        TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_ingresos_periodo           TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_viajes_completados_conductor TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_ingresos_conductor_periodo TO 'taxi_operador'@'__APP_HOST__';
+
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_cliente_crear           TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_cliente_actualizar      TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_cliente_retirar         TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_cliente_reactivar       TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_conductor_crear         TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_conductor_actualizar    TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_conductor_disponibilidad TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_conductor_retirar       TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_conductor_reactivar     TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_vehiculo_crear          TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_vehiculo_actualizar     TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_vehiculo_disponibilidad TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_vehiculo_retirar        TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_vehiculo_reactivar      TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_tarifa_crear            TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_tarifa_actualizar       TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_viaje_crear             TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_viaje_actualizar        TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_viaje_asignar           TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_viaje_actualizar_estado TO 'taxi_operador'@'__APP_HOST__';
+GRANT EXECUTE ON PROCEDURE taxi_central.sp_pago_registrar          TO 'taxi_operador'@'__APP_HOST__';
+
+-- ---------------------------------------------------------------------
+-- Consulta: solo lectura de vistas y funciones de informes.
+-- ---------------------------------------------------------------------
+GRANT SELECT ON taxi_central.vw_clientes                   TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_conductores                TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_disponibilidad_conductores TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_vehiculos                  TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_disponibilidad_vehiculos   TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_tarifas                    TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_detalle             TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_pendientes_asignacion TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_en_curso            TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_pendientes_cobro    TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_viajes_conductores         TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_pagos_detalle              TO 'taxi_consulta'@'__READ_HOST__';
+GRANT SELECT ON taxi_central.vw_ingresos_por_dia           TO 'taxi_consulta'@'__READ_HOST__';
+
+GRANT EXECUTE ON FUNCTION taxi_central.fn_total_cobrado_viaje        TO 'taxi_consulta'@'__READ_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_ingresos_periodo           TO 'taxi_consulta'@'__READ_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_viajes_completados_conductor TO 'taxi_consulta'@'__READ_HOST__';
+GRANT EXECUTE ON FUNCTION taxi_central.fn_ingresos_conductor_periodo TO 'taxi_consulta'@'__READ_HOST__';
+
+FLUSH PRIVILEGES;

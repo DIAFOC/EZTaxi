@@ -1,0 +1,17 @@
+==================================================================
+Evidencia de pruebas unitarias
+Comando: go test -tags ci ./... (driver Fyne headless)
+==================================================================
+
+?   	taxicentral/cmd/taxi-central	[no test files]
+?   	taxicentral/cmd/taxi-central-gui	[no test files]
+?   	taxicentral/cmd/taxi-privprobe	[no test files]
+?   	taxicentral/cmd/taxi-setup	[no test files]
+ok  	taxicentral/internal/config	(cached)
+ok  	taxicentral/internal/gui	(cached)
+?   	taxicentral/internal/mysqlx	[no test files]
+ok  	taxicentral/internal/sqlutil	(cached)
+?   	taxicentral/internal/store	[no test files]
+?   	taxicentral/internal/ui	[no test files]
+ok  	taxicentral/internal/validation	(cached)
+Mon Nov 30 10:52:06 AM GMT 2026

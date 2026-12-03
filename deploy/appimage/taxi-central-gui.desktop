@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sitio de Taxis Central — GUI
+Comment=Despacho local de taxis con MariaDB (GUI nativa)
+Exec=taxi-central-gui
+Icon=taxi-central-gui
+Terminal=false
+Categories=Utility;
+Keywords=taxi;despacho;viajes;

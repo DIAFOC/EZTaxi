@@ -1,0 +1,22 @@
+==================================================================
+Evidencia de empaquetado GUI nativa (Fyne)
+==================================================================
+
+bin/taxi-central-gui: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=6453198f1a8289f3ddd61e18e3ac8e0398018839, for GNU/Linux 3.2.0, stripped
+-rwxr-xr-x. 1 cos cos 65M Nov 30 10:51 dist/TaxiCentralGUI-1.1.0-x86_64.AppImage
+taxi-central-gui 1.1.0
+taxi-central 1.0.0
+TAXI_CENTRAL_GUI_OK user=taxi_operador@% database=taxi_central role=operador server="10.11.19-MariaDB-ubu2204"
+
+--- Apertura GUI en el host (timeout 6s) ---
+Apertura finalizada sin errores reportados.
+
+--- AppImage dentro de Fedora/Mint con display compartido ---
+Fedora: ejecución finalizada.
+Mint: ejecución finalizada.
+Mon Nov 30 10:52:47 AM GMT 2026
+
+--- Verificación final de AppImage GUI ---
+taxi-central-gui 1.1.0
+TAXI_CENTRAL_GUI_OK user=taxi_operador@% database=taxi_central role=operador server="10.11.19-MariaDB-ubu2204"
+Mon Nov 30 03:31:17 PM GMT 2026

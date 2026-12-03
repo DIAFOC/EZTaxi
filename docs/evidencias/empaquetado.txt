@@ -1,0 +1,46 @@
+==================================================================
+Evidencia de empaquetado: binario estático, OCI y AppImage
+Fecha: 2026-11-23 16:28:57 GMT
+Datos ficticios; no se muestran contraseñas.
+==================================================================
+
+--- Binario estático ---
+/home/cos/Documents/Taxi-Site/bin/taxi-central: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=eDEn2u_2HprjA2NH-ViV/VdJVdzTiqtZKQ_RAkZoZ/m6Gb37rzO8MS4Cb0LQGG/Z_Kluucw8tchkFzcfx7F, BuildID[sha1]=a34d431d48ab5a75c65f8ba3649db24242b871ff, stripped
+
+--- Imagen OCI disponible ---
+REPOSITORY:TAG                                                    SIZE        IMAGE ID
+localhost/taxi-central:1.0.0                                      368 MB      493ef1f56c02
+
+Primera ejecución de la imagen OCI (volúmenes nuevos)…
+Preparando base de datos y cuentas de aplicación (primera ejecución)…
+  verificación: vistas accesibles; tablas directas y mysql.user denegados.
+  verificación: cuenta de consulta solo lectura operativa.
+Preparación completada.
+  Base de datos:         taxi_central
+  Usuario operador:      taxi_operador (privilegios mínimos, API de negocio)
+  Usuario consulta:      taxi_consulta (solo vistas y funciones de informe)
+  Configuración:         /var/lib/taxi-central/config.env (0600)
+  Configuración lectura: /var/lib/taxi-central/consulta.env (0600)
+TAXI_CENTRAL_OK user=taxi_operador@% database=taxi_central role=operador write=si server="10.11.19-MariaDB-ubu2204"
+
+--- Segunda ejecución (persistencia de volúmenes; sin reconstrucción) ---
+Configuración existente encontrada; no se reconstruye la base.
+  7) Resumen general
+Opción: Resumen general (vistas y función de ingresos):
+  Clientes activos:                 5
+  Conductores activos:              5
+  Vehículos activos:                6
+  Ingresos de hoy:                  $150.00
+  7) Resumen general
+Opción: Hasta luego.
+
+--- AppImage del cliente ---
+-rwxr-xr-x. 1 cos cos 3.1M Nov 23 16:19 /home/cos/Documents/Taxi-Site/dist/TaxiCentral-1.0.0-x86_64.AppImage
+taxi-central 1.0.0
+TAXI_CENTRAL_OK user=taxi_operador@% database=taxi_central role=operador write=si server="10.11.19-MariaDB-ubu2204"
+--- AppImage dentro de distrobox Fedora 44 ---
+taxi-central 1.0.0
+
+--- Resultado ---
+La imagen OCI incluye app + MariaDB y prepara la base en la primera ejecución.
+La AppImage es solo el cliente estático; requiere MariaDB y configuración externa.

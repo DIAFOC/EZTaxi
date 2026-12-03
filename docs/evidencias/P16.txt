@@ -1,0 +1,147 @@
+==================================================================
+P16 — P16 Pago de viaje no completado
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO      TARIFA   COBRO
+10  2026-11-22 14:31  Jorge Mendoza Díaz    Calle Morelos 12 → Aeropuerto Internac…      Rosa Elena Vargas     XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  COMPLETADO  $80.00   PENDIENTE DE COBRO
+ID del viaje a pagar: Viaje #4 — ASIGNADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Calle Morelos 12
+Destino:            Terminal de Autobuses del Norte
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 15:31
+Hora solicitada:    2026-11-24 16:31
+Fin estimado:       2026-11-24 17:31 (ventana 60 min)
+Pasajeros:          3
+Conductor:          Miguel Ángel Santos (ID 3) — licencia LIC-0003
+Vehículo:           Toyota Corolla 2021 — placa JKL9012 (ID 3, capacidad 4)
+Tarifa acordada:    $150.00 (referencia: Viaje medio)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+Aviso: el viaje está en estado ASIGNADO; la base rechazará el pago.
+Importe cobrado (debe ser igual a la tarifa acordada) [150.00]: Método de pago:
+  1) EFECTIVO
+  2) TARJETA
+  3) TRANSFERENCIA
+Opción: Resumen: viaje #4, importe $150.00, método EFECTIVO.
+No se solicitan ni almacenan datos de tarjeta; solo método e importe.
+¿Registrar el pago único? [s/N]: Error: Solo se puede pagar un viaje COMPLETADO.
+
+--- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- El viaje 4 sigue ASIGNADO y sin pago ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #4 — ASIGNADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Calle Morelos 12
+Destino:            Terminal de Autobuses del Norte
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 15:31
+Hora solicitada:    2026-11-24 16:31
+Fin estimado:       2026-11-24 17:31 (ventana 60 min)
+Pasajeros:          3
+Conductor:          Miguel Ángel Santos (ID 3) — licencia LIC-0003
+Vehículo:           Toyota Corolla 2021 — placa JKL9012 (ID 3, capacidad 4)
+Tarifa acordada:    $150.00 (referencia: Viaje medio)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

@@ -1,0 +1,164 @@
+==================================================================
+P06 — P06 Placa duplicada y capacidad inválida
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Intento de registrar un segundo vehículo activo con placa TST9012 ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Registrar vehículo nuevo. Enter vacío cancela.
+Placa (estándar CDMX; se normaliza): Marca: Modelo: Capacidad de pasajeros (1-8) [4]: ¿Registrar vehículo placa TST9012 (Nissan Duplicado P06), capacidad 4? [S/n]: Error: Ya existe un vehículo activo con esa placa.
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Intento con capacidad 9 ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Registrar vehículo nuevo. Enter vacío cancela.
+Placa (estándar CDMX; se normaliza): Marca: Modelo: Capacidad de pasajeros (1-8) [4]: Error: la capacidad debe estar entre 1 y 8
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Búsqueda del vehículo inválido ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: Buscar por placa, marca o modelo (Enter = todos): ¿Incluir vehículos retirados? [s/N]: No hay vehículos que coincidan.
+
+--- VEHÍCULOS ---
+  1) Listar / buscar vehículos
+  2) Registrar vehículo
+  3) Modificar vehículo
+  4) Cambiar disponibilidad
+  5) Retirar vehículo
+  6) Reactivar vehículo
+  7) Historial de viajes de un vehículo
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

@@ -1,0 +1,57 @@
+==================================================================
+P02 — P02 Permisos de la cuenta de aplicación y RBAC
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+Cuenta de aplicación: taxi_operador@%, base taxi_central
+Privilegios efectivos (sin contraseñas):
+  GRANT USAGE ON *.* TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_clientes` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_disponibilidad_conductores` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_viajes_detalle` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_tarifas` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_viajes_pendientes_asignacion` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_viajes_pendientes_cobro` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_disponibilidad_vehiculos` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_pagos_detalle` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_vehiculos` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_ingresos_por_dia` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_viajes_en_curso` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_conductores` TO `taxi_operador`@`%`
+  GRANT SELECT ON `taxi_central`.`vw_viajes_conductores` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_pago_registrar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_vehiculo_retirar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_vehiculo_crear` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_tarifa_actualizar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_vehiculo_reactivar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_cliente_crear` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_conductor_disponibilidad` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_viaje_asignar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_cliente_reactivar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_conductor_reactivar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_conductor_actualizar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_vehiculo_disponibilidad` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_viaje_actualizar_estado` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_cliente_retirar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_viaje_actualizar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_conductor_crear` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_conductor_retirar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_vehiculo_actualizar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_tarifa_crear` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_viaje_crear` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON PROCEDURE `taxi_central`.`sp_cliente_actualizar` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON FUNCTION `taxi_central`.`fn_ingresos_periodo` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON FUNCTION `taxi_central`.`fn_viajes_completados_conductor` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON FUNCTION `taxi_central`.`fn_total_cobrado_viaje` TO `taxi_operador`@`%`
+  GRANT EXECUTE ON FUNCTION `taxi_central`.`fn_ingresos_conductor_periodo` TO `taxi_operador`@`%`
+OK     lectura de vista permitida (vw_tarifas: 4 filas)
+OK     lectura directa de tabla base denegada
+OK     acceso a la base mysql denegado
+OK     acción administrativa CREATE DATABASE denegada
+OK     EXECUTE de procedimiento permitido; regla de negocio rechazó datos vacíos
+--- Cuenta de consulta (RBAC de solo lectura) ---
+Cuenta de consulta: taxi_consulta@%
+OK     lectura de vistas permitida para consulta
+OK     ejecución de procedimientos de escritura denegada para consulta
+Resultado: privilegios mínimos verificados.

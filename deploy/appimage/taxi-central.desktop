@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sitio de Taxis Central
+Comment=Sistema de despacho de taxis (cliente de consola; requiere MariaDB)
+Exec=taxi-central
+Icon=taxi-central
+Terminal=true
+Categories=Utility;
+Keywords=taxi;despacho;viajes;

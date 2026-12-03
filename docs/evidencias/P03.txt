@@ -1,0 +1,68 @@
+==================================================================
+P03 — P03 Registrar cliente y consultarlo
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: Registrar cliente nuevo. Enter vacío cancela.
+Nombre completo: Teléfono (se conservarán solo dígitos): Dirección (opcional): ¿Registrar a Cliente Prueba P03 con teléfono 5559001003? [S/n]: Cliente registrado con ID 7.
+ID  NOMBRE              TELÉFONO    DIRECCIÓN       ESTADO  VIAJES  ÚLTIMO VIAJE  MOTIVO BAJA
+7   Cliente Prueba P03  5559001003  Calle Prueba 3  Activo  0       -             -
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: Buscar por nombre o teléfono (Enter = todos): ¿Incluir clientes retirados? [s/N]: ID  NOMBRE              TELÉFONO    DIRECCIÓN       ESTADO  VIAJES  ÚLTIMO VIAJE  MOTIVO BAJA
+7   Cliente Prueba P03  5559001003  Calle Prueba 3  Activo  0       -             -
+
+--- CLIENTES ---
+  1) Listar / buscar clientes
+  2) Registrar cliente
+  3) Modificar cliente
+  4) Retirar cliente
+  5) Reactivar cliente
+  6) Historial de viajes de un cliente
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

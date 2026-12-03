@@ -1,0 +1,167 @@
+==================================================================
+P14 — P14 Pago exacto de viaje completado y trigger pagado
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Antes del pago ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #3 — COMPLETADO — Cobro: PENDIENTE DE COBRO
+────────────────────────────────────────────────────────────────────────
+Cliente:            María Fernanda Ruiz (ID 3)
+Teléfono contacto:  5551000003
+Origen:             Insurgentes Sur 900
+Destino:            Calle Madero 30
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 14:31
+Hora solicitada:    2026-11-23 14:31
+Fin estimado:       2026-11-23 15:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Luis Alberto Torres (ID 1) — licencia LIC-0001
+Vehículo:           Nissan Versa 2020 — placa ABC1234 (ID 1, capacidad 4)
+Tarifa acordada:    $180.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 14:41 / 2026-11-23 15:01
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- Registrar pago exacto ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO      TARIFA   COBRO
+10  2026-11-22 14:31  Jorge Mendoza Díaz    Calle Morelos 12 → Aeropuerto Internac…      Rosa Elena Vargas     XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+3   2026-11-23 14:31  María Fernanda Ruiz   Insurgentes Sur 900 → Calle Madero 30        Luis Alberto Torres   ABC1234  COMPLETADO  $180.00  PENDIENTE DE COBRO
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  COMPLETADO  $80.00   PENDIENTE DE COBRO
+ID del viaje a pagar: Viaje #3 — COMPLETADO — Cobro: PENDIENTE DE COBRO
+────────────────────────────────────────────────────────────────────────
+Cliente:            María Fernanda Ruiz (ID 3)
+Teléfono contacto:  5551000003
+Origen:             Insurgentes Sur 900
+Destino:            Calle Madero 30
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 14:31
+Hora solicitada:    2026-11-23 14:31
+Fin estimado:       2026-11-23 15:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Luis Alberto Torres (ID 1) — licencia LIC-0001
+Vehículo:           Nissan Versa 2020 — placa ABC1234 (ID 1, capacidad 4)
+Tarifa acordada:    $180.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 14:41 / 2026-11-23 15:01
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+Importe cobrado (debe ser igual a la tarifa acordada) [180.00]: Método de pago:
+  1) EFECTIVO
+  2) TARJETA
+  3) TRANSFERENCIA
+Opción: Resumen: viaje #3, importe $180.00, método EFECTIVO.
+No se solicitan ni almacenan datos de tarjeta; solo método e importe.
+¿Registrar el pago único? [s/N]: Pago registrado. El trigger marcó el viaje como pagado.
+Viaje #3 — COMPLETADO — Cobro: PAGADO
+────────────────────────────────────────────────────────────────────────
+Cliente:            María Fernanda Ruiz (ID 3)
+Teléfono contacto:  5551000003
+Origen:             Insurgentes Sur 900
+Destino:            Calle Madero 30
+Modalidad:          INMEDIATO
+Solicitud:          2026-11-23 14:31
+Hora solicitada:    2026-11-23 14:31
+Fin estimado:       2026-11-23 15:31 (ventana 60 min)
+Pasajeros:          2
+Conductor:          Luis Alberto Torres (ID 1) — licencia LIC-0001
+Vehículo:           Nissan Versa 2020 — placa ABC1234 (ID 1, capacidad 4)
+Tarifa acordada:    $180.00 (referencia: Viaje corto)
+Inicio / fin:       2026-11-23 14:41 / 2026-11-23 15:01
+Pago:               #4 $180.00 — EFECTIVO — 2026-11-23 16:31
+Total cobrado:      $180.00
+
+--- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

@@ -1,0 +1,297 @@
+==================================================================
+P21 — P21 Error simulado sin datos parciales
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+
+--- Falla de capacidad en asignación ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR    PLACA        ESTADO      TARIFA   COBRO
+6   2026-11-23 16:31  OCASIONAL 5553000006  Calle 5 de Mayo 20 → Museo de Antropolog…    SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+7   2026-11-25 16:31  Carlos Ramírez Soto   Calle Juárez 45 → Ciudad Universitaria       SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+12  2099-01-01 10:00  Jorge Mendoza Díaz    Origen P07 programa… → Destino P07 program…  SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $250.00  NO APLICA
+14  2099-01-02 10:30  OCASIONAL 5559001102  Origen P11 B → Destino P11 B                 SIN ASIGNAR  SIN ASIGNAR  SOLICITADO  $80.00   NO APLICA
+Conductores disponibles en este momento:
+ID  NOMBRE                TELÉFONO    LICENCIA    ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+7   Conductor Prueba P05  5559002005  LIC-P05-01  DISPONIBLE  2       2099-01-02 10:00  -
+6   Elena Ortiz Salinas   5552000006  LIC-0006    DISPONIBLE  0       -                 -
+1   Luis Alberto Torres   5552000001  LIC-0001    DISPONIBLE  2       -                 -
+3   Miguel Ángel Santos   5552000003  LIC-0003    DISPONIBLE  1       2026-11-24 16:31  -
+Vehículos disponibles en este momento:
+ID  PLACA    MARCA / MODELO       CAP.  ESTADO      VIAJES  PRÓX. ASIGNACIÓN  MOTIVO BAJA
+1   ABC1234  Nissan Versa 2020    4     DISPONIBLE  2       -                 -
+3   JKL9012  Toyota Corolla 2021  4     DISPONIBLE  1       2026-11-24 16:31  -
+7   PLM4567  Nissan March 2024    2     DISPONIBLE  0       -                 -
+8   TST9012  Nissan Prueba P05    4     DISPONIBLE  2       2099-01-02 10:00  -
+6   UIO2345  Kia Rio 2022         4     DISPONIBLE  0       -                 -
+El sistema rechazará traslapes de 60 min, recursos no disponibles o capacidad insuficiente.
+ID del viaje a asignar: ID del conductor: ID del vehículo: ¿Confirmar asignación? [S/n]: Error: El vehículo no tiene capacidad suficiente para los pasajeros.
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- El viaje sigue SOLICITADO y sin asignación ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #12 — SOLICITADO — Cobro: NO APLICA
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Origen P07 programado
+Destino:            Destino P07 programado
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-23 16:31
+Hora solicitada:    2099-01-01 10:00
+Fin estimado:       2099-01-01 11:00 (ventana 60 min)
+Pasajeros:          3
+Conductor:          SIN ASIGNAR
+Vehículo:           SIN ASIGNAR
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       - / -
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Falla de importe en pago del viaje 10 ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: ID  SOLICITADA        CLIENTE               ORIGEN → DESTINO                             CONDUCTOR             PLACA    ESTADO      TARIFA   COBRO
+10  2026-11-22 14:31  Jorge Mendoza Díaz    Calle Morelos 12 → Aeropuerto Internac…      Rosa Elena Vargas     XYZ5678  COMPLETADO  $250.00  PENDIENTE DE COBRO
+11  2026-11-23 16:31  OCASIONAL 5559007007  Origen P07 inmediato → Destino P07 inmedia…  Conductor Prueba P05  TST9012  COMPLETADO  $80.00   PENDIENTE DE COBRO
+ID del viaje a pagar: Viaje #10 — COMPLETADO — Cobro: PENDIENTE DE COBRO
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Calle Morelos 12
+Destino:            Aeropuerto Internacional Benito Juárez
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-22 14:31
+Hora solicitada:    2026-11-22 14:31
+Fin estimado:       2026-11-22 15:31 (ventana 60 min)
+Pasajeros:          1
+Conductor:          Rosa Elena Vargas (ID 2) — licencia LIC-0002
+Vehículo:           Chevrolet Aveo 2019 — placa XYZ5678 (ID 2, capacidad 4)
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       2026-11-22 14:51 / 2026-11-22 15:21
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+Importe cobrado (debe ser igual a la tarifa acordada) [250.00]: Método de pago:
+  1) EFECTIVO
+  2) TARJETA
+  3) TRANSFERENCIA
+Opción: Resumen: viaje #10, importe $100.00, método EFECTIVO.
+No se solicitan ni almacenan datos de tarjeta; solo método e importe.
+¿Registrar el pago único? [s/N]: Error: El importe debe ser exactamente igual a la tarifa acordada.
+
+--- PAGOS ---
+  1) Listar viajes completados pendientes de cobro
+  2) Registrar pago de un viaje completado
+  3) Consultar pagos registrados
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: 
+Entrada finalizada. Saliendo.
+
+--- El viaje 10 sigue pendiente de cobro y sin pago ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: ID de viaje: Viaje #10 — COMPLETADO — Cobro: PENDIENTE DE COBRO
+────────────────────────────────────────────────────────────────────────
+Cliente:            Jorge Mendoza Díaz (ID 4)
+Teléfono contacto:  5551000004
+Origen:             Calle Morelos 12
+Destino:            Aeropuerto Internacional Benito Juárez
+Modalidad:          PROGRAMADO
+Solicitud:          2026-11-22 14:31
+Hora solicitada:    2026-11-22 14:31
+Fin estimado:       2026-11-22 15:31 (ventana 60 min)
+Pasajeros:          1
+Conductor:          Rosa Elena Vargas (ID 2) — licencia LIC-0002
+Vehículo:           Chevrolet Aveo 2019 — placa XYZ5678 (ID 2, capacidad 4)
+Tarifa acordada:    $250.00 (referencia: Viaje largo)
+Inicio / fin:       2026-11-22 14:51 / 2026-11-22 15:21
+Pago:               sin pago registrado
+Total cobrado:      $0.00
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

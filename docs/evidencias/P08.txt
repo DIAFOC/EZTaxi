@@ -1,0 +1,142 @@
+==================================================================
+P08 — P08 Solicitud con datos incompletos/inválidos
+Fecha de ejecución: 2026-11-23 16:31:13 GMT
+Datos ficticios. No se muestran contraseñas ni credenciales.
+==================================================================
+
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: Nueva solicitud de viaje. Enter vacío cancela.
+ID  NOMBRE                  TELÉFONO    DIRECCIÓN                     ESTADO  VIAJES  ÚLTIMO VIAJE      MOTIVO BAJA
+1   Ana López Hernández     5551000001  Av. Reforma 100, Cuauhtémoc   Activo  2       2026-11-23 16:21  -
+2   Carlos Ramírez Soto     5551000002  Calle Juárez 45, Centro       Activo  2       2026-11-25 16:31  -
+6   Cliente Ocasional Demo  5551000099  -                             Activo  0       -                 -
+7   Cliente Prueba P03      5559001003  Calle Prueba 3                Activo  0       -                 -
+4   Jorge Mendoza Díaz      5551000004  Calle Morelos 12, Coyoacán    Activo  3       2099-01-01 10:00  -
+3   María Fernanda Ruiz     5551000003  Insurgentes Sur 900, Benito…  Activo  2       2026-11-23 14:31  -
+ID de cliente (0 = cliente ocasional): Teléfono de contacto (obligatorio para ocasional): Lugar de origen: Destino: Número de pasajeros (1-8) [1]: Modalidad:
+  1) INMEDIATO
+  2) PROGRAMADO
+Opción: ID  NOMBRE             MONTO    ESTADO
+4   Servicio nocturno  $200.00  Activa
+1   Viaje corto        $80.00   Activa
+3   Viaje largo        $250.00  Activa
+2   Viaje medio        $170.00  Activa
+Tarifa de referencia (ID, 0 = solo importe manual): Importe acordado en MXN [80.00]: Resumen: A → Destino P08, INMEDIATO, 1 pasajero(s), contacto 5559008008, tarifa $80.00
+Cliente ocasional sin cuenta permanente. Ventana de traslape: 60 minutos.
+¿Registrar la solicitud? [S/n]: Error: El origen es obligatorio (entre 3 y 200 caracteres).
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Búsqueda por el contacto; no debe existir el viaje ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_operador@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:31:13
+Rol de aplicación:       OPERADOR (escritura habilitada)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: Estado:
+  1) Todos
+  2) SOLICITADO
+  3) ASIGNADO
+  4) EN_CURSO
+  5) COMPLETADO
+  6) CANCELADO
+Opción: Cliente o teléfono (Enter = todos): Conductor (Enter = todos): Placa (Enter = todas): Fecha desde (AAAA-MM-DD, Enter = sin límite): Fecha hasta (AAAA-MM-DD, Enter = sin límite): No hay viajes que coincidan.
+0 viaje(s).
+
+--- VIAJES Y ASIGNACIONES ---
+  1) Registrar solicitud de viaje
+  2) Buscar / listar viajes
+  3) Ver detalle de un viaje
+  4) Asignar conductor y vehículo
+  5) Iniciar viaje (pasar a EN CURSO)
+  6) Completar viaje
+  7) Cancelar viaje
+  8) Editar solicitud (solo SOLICITADO)
+  9) Ver viajes pendientes de asignación
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.

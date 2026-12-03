@@ -1,0 +1,30 @@
+==================================================================
+Pruebas GUI Fyne (headless) — taxi-central-gui
+Comando: go test -tags ci -v ./internal/gui
+==================================================================
+
+=== RUN   TestDispatchBoardRenders
+    app_test.go:37: el indicador de carga está oculto al inicio
+    app_test.go:53: captura GUI: /tmp/TestDispatchBoardRenders2962584460/001/despacho.png
+--- PASS: TestDispatchBoardRenders (0.15s)
+=== RUN   TestNavigationAllPages
+    app_test.go:65: captura GUI: /tmp/TestNavigationAllPages1701343451/001/clientes.png
+    app_test.go:67: captura GUI: /tmp/TestNavigationAllPages1701343451/002/conductores.png
+    app_test.go:69: captura GUI: /tmp/TestNavigationAllPages1701343451/003/vehiculos.png
+    app_test.go:71: captura GUI: /tmp/TestNavigationAllPages1701343451/004/pagos.png
+    app_test.go:73: captura GUI: /tmp/TestNavigationAllPages1701343451/005/informes.png
+--- PASS: TestNavigationAllPages (0.53s)
+=== RUN   TestThemeVariants
+    app_test.go:85: captura GUI: /tmp/TestThemeVariants641218800/001/despacho-oscuro.png
+    app_test.go:90: captura GUI: /tmp/TestThemeVariants641218800/002/despacho-ny.png
+    app_test.go:93: captura GUI: /tmp/TestThemeVariants641218800/003/despacho-claro.png
+--- PASS: TestThemeVariants (0.43s)
+=== RUN   TestBuildTripInput
+--- PASS: TestBuildTripInput (0.00s)
+=== RUN   TestEstimatedProgress
+--- PASS: TestEstimatedProgress (0.00s)
+=== RUN   TestBackendFlowThroughGUI
+--- PASS: TestBackendFlowThroughGUI (0.02s)
+PASS
+ok  	taxicentral/internal/gui	1.149s
+Mon Nov 30 03:31:17 PM GMT 2026

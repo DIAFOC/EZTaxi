@@ -1,0 +1,13 @@
+bin
+dist
+build
+.git
+docs
+tests
+Visual Reference
+Prompt.md
+Requerimientos_SitioTaxis.md
+internal/**/*_test.go
+*.AppImage
+*.md
+!README.md

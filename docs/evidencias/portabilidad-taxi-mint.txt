@@ -1,0 +1,98 @@
+==================================================================
+Portabilidad en taxi-mint
+Fecha: 2026-11-23 16:16:44 GMT
+Binario estático taxi-central; datos ficticios; sin contraseñas.
+==================================================================
+
+Starting container...                   	[32m [ OK ]
+[0mInstalling basic packages...            	[32m [ OK ]
+[0mSetting up devpts mounts...             	[32m [ OK ]
+[0mSetting up read-only mounts...          	[32m [ OK ]
+[0mSetting up read-write mounts...         	[32m [ OK ]
+[0mSetting up host's sockets integration...	[32m [ OK ]
+[0mIntegrating host's themes, icons, fonts...	[32m [ OK ]
+[0mSetting up distrobox profile...         	[32m [ OK ]
+[0mSetting up sudo...                      	[32m [ OK ]
+[0mSetting up user groups...               	[32m [ OK ]
+[0mSetting up user's group list...         	[32m [ OK ]
+[0mSetting up existing user - username...  	[32m [ OK ]
+[0mSetting up existing user - shell...     	[32m [ OK ]
+[0mSetting up user home...                 	[32m [ OK ]
+[0mEnsuring user's access...               	[32m [ OK ]
+[0m
+Container Setup Complete!
+--- Sistema operativo del contenedor ---
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+VERSION_ID="24.04"
+ID=ubuntu
+
+--- Versión del programa ---
+taxi-central dev
+
+--- ¿Binario dinámico? ---
+	not a dynamic executable
+
+--- Healthcheck de conexión (cuenta de operador) ---
+TAXI_CENTRAL_OK user=taxi_operador@% database=taxi_central role=operador write=si server="10.11.19-MariaDB-ubu2204"
+
+--- Menú e informe con cuenta de solo consulta ---
+==========================================================================
+  SITIO DE TAXIS CENTRAL — Sistema de despacho y cobros
+==========================================================================
+Cuenta de base de datos: taxi_consulta@%
+Base de datos:           taxi_central
+Servidor:                10.11.19-MariaDB-ubu2204
+Hora del servidor:       2026-11-23 16:17:38
+Rol de aplicación:       CONSULTA (solo lectura; acciones de escritura ocultas)
+Regla de traslape:       ventana fija de 60 minutos por viaje
+
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: --- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: Resumen general (vistas y función de ingresos):
+  Clientes activos:                 7
+  Conductores activos:              5
+  Vehículos activos:                6
+  Viajes pendientes de asignación:  4
+  Viajes en curso:                  1
+  Viajes completados sin cobro:     2
+  Ingresos de hoy:                  $330.00
+
+--- CONSULTAS E INFORMES ---
+  1) Viajes pendientes de asignación
+  2) Viajes en curso
+  3) Viajes completados pendientes de cobro
+  4) Ingresos por día
+  5) Ingresos por intervalo de fechas
+  6) Viajes e ingresos por conductor en un periodo
+  7) Resumen general
+  0) Volver
+Opción: 
+--- MENÚ PRINCIPAL ---
+  1) Clientes
+  2) Conductores
+  3) Vehículos
+  4) Viajes y asignaciones
+  5) Pagos
+  6) Consultas e informes
+  7) Tarifas
+  0) Salir
+Opción: Hasta luego.
+
+--- Resultado ---
+Si se observa TAXI_CENTRAL_OK y el menú, el binario funciona en esta distribución.
